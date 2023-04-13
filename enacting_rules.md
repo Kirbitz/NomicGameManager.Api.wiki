@@ -1,6 +1,6 @@
 # Enacting Rules
 
-Returns json data about the account creation.
+Returns json data about the rule creation.
 
 - **URL:**
 
@@ -58,7 +58,7 @@ Returns json data about the account creation.
 
   1
 
-- **Auth Required:** Yes, JWT set in Authorization header.
+- **Auth Required:** Yes, Authorization header with a Bearer JWT token.
 
 ## Response
 
